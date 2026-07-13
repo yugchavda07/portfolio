@@ -1,8 +1,10 @@
 export const navigation = [
-  { label: 'Story', href: '#story' },
-  { label: 'Experience', href: '#experience' },
-  { label: 'Projects', href: '#projects' },
-  { label: 'Contact', href: '#contact' },
+  { label: 'HOME', href: '#home' },
+  { label: 'aBout', href: '#story' },
+  { label: 'eXPerience', href: '#experience' },
+  { label: 'SKILLS', href: '#skills' },
+  { label: 'PROJECTS', href: '#projects' },
+  { label: 'cONTACT', href: '#contact' },
 ]
 
 export const proofPoints = [

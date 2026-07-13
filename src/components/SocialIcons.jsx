@@ -9,7 +9,7 @@ export default function SocialIcons({ className = '' }) {
           href={link.url}
           target="_blank"
           rel="noopener noreferrer"
-          className="rounded-full border border-white/10 bg-white/5 p-2.5 text-white/65 transition-all duration-300 hover:-translate-y-0.5 hover:border-white/20 hover:bg-white/10 hover:text-white"
+          className="rounded-full border border-slate-200 bg-white p-2.5 text-slate-500 shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:border-slate-350 hover:bg-slate-50 hover:text-slate-900 dark:border-white/10 dark:bg-white/5 dark:text-slate-400 dark:shadow-none dark:hover:border-white/20 dark:hover:bg-white/10 dark:hover:text-white"
           aria-label={link.name}
         >
           <svg viewBox="0 0 24 24" fill="currentColor" className="h-4 w-4">

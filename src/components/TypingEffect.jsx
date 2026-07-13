@@ -25,9 +25,9 @@ export default function TypingEffect() {
   }, [charIndex, deleting, index])
 
   return (
-    <span className="text-amber-200 font-mono">
+    <span className="font-mono text-amber-600 dark:text-amber-300">
       {typingStrings[index].substring(0, charIndex)}
-      <span className="inline-block w-[2px] h-[1em] bg-amber-400 ml-0.5 animate-pulse align-middle" />
+      <span className="ml-0.5 inline-block h-[1.1em] w-[2px] align-middle bg-amber-500 dark:bg-amber-400 animate-pulse" />
     </span>
   )
 }

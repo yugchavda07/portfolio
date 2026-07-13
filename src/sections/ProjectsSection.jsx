@@ -5,23 +5,22 @@ import { projects } from '../data/portfolio.js'
 export default function ProjectsSection() {
   return (
     <Reveal delay={300}>
-      <section id="projects" className="mt-6 scroll-mt-[40vh]">
-        <div className="flex flex-col gap-3 lg:flex-row lg:items-end lg:justify-between">
+      <section id="projects" className="mt-6 scroll-mt-24">
+        <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between mb-7">
           <div>
-            <p className="text-xs font-semibold uppercase tracking-[0.34em] text-amber-200/80">
+            <p className="text-xs font-semibold uppercase tracking-widest text-indigo-600 dark:text-indigo-400">
               Selected Work
             </p>
-            <h2 className="mt-4 max-w-3xl text-3xl font-bold tracking-[-0.05em] text-white sm:text-4xl">
-              Projects that show both your frontend polish and your backend depth.
+            <h2 className="mt-2 text-2xl font-bold text-slate-800 dark:text-white">
+              Featured Projects
             </h2>
           </div>
-          <p className="max-w-xl text-sm leading-7 text-white/62">
-            Each project represents real built products, not tutorial exercises. They
-            demonstrate end-to-end thinking from database schema to user interface.
+          <p className="text-sm text-slate-500 dark:text-slate-400 max-w-sm sm:text-right">
+            Real products — built end-to-end with a full stack
           </p>
         </div>
 
-        <div className="mt-6 grid gap-4 lg:grid-cols-3">
+        <div className="grid gap-5 sm:grid-cols-2">
           {projects.map((project, index) => (
             <ProjectCard key={project.title} project={project} index={index} />
           ))}
